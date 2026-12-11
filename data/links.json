@@ -226,20 +226,11 @@
     },
     {
       "id": "review-open-seats",
-      "title": "Review panel: open seats",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/#review-panel-open-seats",
-      "category": "approvals",
-      "note": "Staffing gaps approval: Approve, Deny or Reserve each seat (incl. Commercial lending seat)",
-      "status": "Awaiting owner approval",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "ticket-dashboard",
-      "title": "Owner ticket dashboard",
+      "title": "Approvals: pending tickets",
       "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/8d004dc8-8043-4910-b067-3ac1570c4e86",
       "category": "approvals",
-      "note": "Items waiting on the owner (sign-in needed)",
-      "status": "",
+      "note": "Pending-approval tickets on the owner ticket dashboard: seats (incl. Commercial lending seat), design picks and more",
+      "status": "Private (sign-in)",
       "added": "2026-12-10"
     },
     {
