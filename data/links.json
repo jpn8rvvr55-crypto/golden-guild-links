@@ -117,6 +117,15 @@
       "added": "2026-12-10"
     },
     {
+      "id": "included-franchise-benefits",
+      "title": "Included Franchise Benefits",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/#included-franchise-benefits",
+      "category": "sites",
+      "note": "Everything a franchise receives: 78 tiles in 7 groups, under the Organization tree",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
       "id": "scoreboards",
       "title": "Scoreboard production package",
       "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/",
@@ -220,7 +229,7 @@
       "title": "Review panel: open seats",
       "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/#review-panel-open-seats",
       "category": "approvals",
-      "note": "Staffing gaps approval: Approve, Deny or Reserve each seat",
+      "note": "Staffing gaps approval: Approve, Deny or Reserve each seat (incl. Commercial lending seat)",
       "status": "Awaiting owner approval",
       "added": "2026-12-10"
     },
