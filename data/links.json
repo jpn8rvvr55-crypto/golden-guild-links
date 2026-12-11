@@ -304,6 +304,15 @@
       "note": "Source and data file for this page",
       "status": "Live",
       "added": "2026-12-10"
+    },
+    {
+      "id": "tagline-matchup",
+      "title": "Tagline matchup (internal)",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/internal/tagline-matchup.html",
+      "category": "scoreboards",
+      "note": "Six step-two tagline candidates ranked head-to-head on the scoreboard; unlisted, not linked from the public nav",
+      "status": "Internal",
+      "added": "2026-12-10"
     }
   ]
 }
