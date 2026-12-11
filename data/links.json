@@ -6,49 +6,49 @@
     {
       "id": "sites",
       "title": "Sites",
-      "icon": "🏟️",
+      "icon": "\ud83c\udfdf\ufe0f",
       "order": 1
     },
     {
       "id": "scoreboards",
       "title": "Scoreboards",
-      "icon": "📺",
+      "icon": "\ud83d\udcfa",
       "order": 2
     },
     {
       "id": "apps",
       "title": "Apps",
-      "icon": "📱",
+      "icon": "\ud83d\udcf1",
       "order": 3
     },
     {
       "id": "approvals",
       "title": "Approvals",
-      "icon": "✅",
+      "icon": "\u2705",
       "order": 4
     },
     {
       "id": "previews",
       "title": "Previews",
-      "icon": "🖼️",
+      "icon": "\ud83d\uddbc\ufe0f",
       "order": 5
     },
     {
       "id": "references",
       "title": "References",
-      "icon": "🔎",
+      "icon": "\ud83d\udd0e",
       "order": 6
     },
     {
       "id": "docs",
       "title": "Docs",
-      "icon": "📄",
+      "icon": "\ud83d\udcc4",
       "order": 7
     },
     {
       "id": "repos",
       "title": "Repos",
-      "icon": "🗂️",
+      "icon": "\ud83d\uddc2\ufe0f",
       "order": 8
     }
   ],
@@ -347,6 +347,15 @@
       "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/5c03e2ec-1769-409f-871a-3950a780fd9e",
       "category": "approvals",
       "note": "Internal planning model: single vs dual-sport net cash timeline from the base model; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "tech-stack-cloud-comparison",
+      "title": "Tech stack: AWS vs Google Cloud vs Azure",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/851884d0-5b25-41b4-be04-839cf126c4e2",
+      "category": "approvals",
+      "note": "Full-stack cloud mapping with early and growth monthly cost estimates (infrastructure only)",
       "status": "Private (sign-in)",
       "added": "2026-12-11"
     }
