@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Golden Guild previews</title>
+<link rel="icon" href="../assets/brand/favicon-32.png">
+<link rel="stylesheet" href="../assets/css/hub.css">
+</head>
+<body class="gallery">
+<header class="top">
+  <a class="back" href="../">← Link hub</a>
+  <h1 id="gtitle">Previews</h1>
+  <p class="sub" id="gsub"></p>
+</header>
+<main id="glist" class="glist"></main>
+<footer class="foot">League admins retain overriding authority.</footer>
+<script>
+const SETS = {
+  master: { title: "Master board restructure previews", sub: "Awaiting owner approval · nothing is live · demo data", items: [
+    ["master-board-concept-annotated.png", "Annotated concept"],
+    ["after-master-ipad-landscape-2col.png", "iPad landscape · 2 columns (center collapsed)"],
+    ["after-master-ipad-landscape-3col-herringbone.png", "iPad landscape · 3 columns, herringbone center"],
+    ["after-master-ipad-portrait-open.png", "iPad portrait · center open"],
+    ["after-master-phone-open.png", "Phone · center open"]
+  ]},
+  icons: { title: "Lower-third icon options", sub: "Preview · nothing is live · basketball B2 selected; hockey open", items: [
+    ["recommendation-card.png", "Recommendation card"],
+    ["options-sheet.png", "Options sheet · hockey H1–H4, basketball B1–B4"],
+    ["h2-vs-h2s.png", "Hockey H2 vs H2s"],
+    ["in-context-basketball.png", "In context · basketball"],
+    ["in-context-hockey.png", "In context · hockey"]
+  ]}
+};
+const set = SETS[new URLSearchParams(location.search).get("set")] || SETS.master;
+document.title = "Golden Guild · " + set.title;
+document.getElementById("gtitle").textContent = set.title;
+document.getElementById("gsub").textContent = set.sub;
+document.getElementById("glist").innerHTML = set.items.map(([f, c]) =>
+  `<figure class="gfig"><a href="${f}" target="_blank" rel="noopener"><img src="${f}" alt="${c}" loading="lazy"></a><figcaption>${c} · tap image to open full size</figcaption></figure>`
+).join("");
+</script>
+</body>
+</html>
