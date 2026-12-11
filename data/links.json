@@ -330,6 +330,15 @@
       "note": "One tab per department with its pending approval tickets; requires owner sign-in",
       "status": "Private (sign-in)",
       "added": "2026-12-10"
+    },
+    {
+      "id": "repo-guild-master-crm",
+      "title": "Guild Master CRM repo (private)",
+      "url": "https://github.com/jpn8rvvr55-crypto/guild-master-crm",
+      "category": "repos",
+      "note": "Main repo for the Guild Master CRM build (private; sign-in needed)",
+      "status": "Private",
+      "added": "2026-12-10"
     }
   ]
 }
