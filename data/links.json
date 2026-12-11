@@ -1,7 +1,7 @@
 {
   "title": "Golden Guild Link Hub",
   "tagline": "Every Golden Guild link, in one place",
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "categories": [
     {
       "id": "sites",
@@ -340,6 +340,15 @@
       "note": "Live J vs Iris catch score with scrolling ticker; requires owner sign-in",
       "status": "Private (sign-in)",
       "added": "2026-12-10"
+    },
+    {
+      "id": "franchisee-projections-timeline",
+      "title": "Franchisee projections timeline (private)",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/5c03e2ec-1769-409f-871a-3950a780fd9e",
+      "category": "approvals",
+      "note": "Internal planning model: single vs dual-sport net cash timeline from the base model; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-11"
     }
   ]
 }
