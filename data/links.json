@@ -313,6 +313,15 @@
       "note": "Six step-two tagline candidates ranked head-to-head on the scoreboard; unlisted, not linked from the public nav",
       "status": "Internal",
       "added": "2026-12-10"
+    },
+    {
+      "id": "approvals-by-department",
+      "title": "Approvals by department (private)",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/caab4f4f-0092-43f5-9ec2-d4892bc2ef63",
+      "category": "approvals",
+      "note": "One tab per department with its pending approval tickets; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-10"
     }
   ]
 }
