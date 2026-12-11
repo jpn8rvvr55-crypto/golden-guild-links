@@ -50,14 +50,6 @@
       "title": "Repos",
       "icon": "🗂️",
       "order": 8
-    },
-    {
-      "title": "J vs Iris scoreboard (private)",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/1aed5d92-a92a-4932-bf1c-faa4a2d892b7",
-      "category": "approvals",
-      "note": "Live J vs Iris catch score with scrolling ticker; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-10"
     }
   ],
   "links": [
@@ -338,6 +330,15 @@
       "category": "repos",
       "note": "Main repo for the Guild Master CRM build (private; sign-in needed)",
       "status": "Private",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "j-vs-iris-scoreboard",
+      "title": "J vs Iris scoreboard (private)",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/1aed5d92-a92a-4932-bf1c-faa4a2d892b7",
+      "category": "approvals",
+      "note": "Live J vs Iris catch score with scrolling ticker; requires owner sign-in",
+      "status": "Private (sign-in)",
       "added": "2026-12-10"
     }
   ]
