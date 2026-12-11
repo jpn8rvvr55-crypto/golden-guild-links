@@ -358,6 +358,15 @@
       "note": "Full-stack cloud mapping with early and growth monthly cost estimates (infrastructure only)",
       "status": "Private (sign-in)",
       "added": "2026-12-11"
+    },
+    {
+      "id": "snapshot-goldenguildusa",
+      "title": "Snapshot site (goldenguildusa.com)",
+      "url": "https://goldenguildusa.com/",
+      "category": "sites",
+      "note": "Custom domain for the snapshot site, served by GitHub Pages",
+      "status": "Live",
+      "added": "2026-12-11"
     }
   ]
 }
