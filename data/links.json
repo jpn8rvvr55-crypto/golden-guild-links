@@ -3,52 +3,307 @@
   "tagline": "Every Golden Guild link, in one place",
   "updated": "2026-12-10",
   "categories": [
-    { "id": "sites",      "title": "Sites",      "icon": "🏟️", "order": 1 },
-    { "id": "scoreboards","title": "Scoreboards","icon": "📺", "order": 2 },
-    { "id": "apps",       "title": "Apps",       "icon": "📱", "order": 3 },
-    { "id": "approvals",  "title": "Approvals",  "icon": "✅", "order": 4 },
-    { "id": "previews",   "title": "Previews",   "icon": "🖼️", "order": 5 },
-    { "id": "references", "title": "References", "icon": "🔎", "order": 6 },
-    { "id": "docs",       "title": "Docs",       "icon": "📄", "order": 7 },
-    { "id": "repos",      "title": "Repos",      "icon": "🗂️", "order": 8 }
+    {
+      "id": "sites",
+      "title": "Sites",
+      "icon": "🏟️",
+      "order": 1
+    },
+    {
+      "id": "scoreboards",
+      "title": "Scoreboards",
+      "icon": "📺",
+      "order": 2
+    },
+    {
+      "id": "apps",
+      "title": "Apps",
+      "icon": "📱",
+      "order": 3
+    },
+    {
+      "id": "approvals",
+      "title": "Approvals",
+      "icon": "✅",
+      "order": 4
+    },
+    {
+      "id": "previews",
+      "title": "Previews",
+      "icon": "🖼️",
+      "order": 5
+    },
+    {
+      "id": "references",
+      "title": "References",
+      "icon": "🔎",
+      "order": 6
+    },
+    {
+      "id": "docs",
+      "title": "Docs",
+      "icon": "📄",
+      "order": 7
+    },
+    {
+      "id": "repos",
+      "title": "Repos",
+      "icon": "🗂️",
+      "order": 8
+    }
   ],
   "links": [
-    { "id": "snapshot", "title": "Snapshot site", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/", "category": "sites", "note": "Company structure, financial snapshot and timeline", "status": "Live", "added": "2026-12-10" },
-    { "id": "snapshot-preview", "title": "Built to Move Up preview", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/preview/", "category": "sites", "note": "Flagship preview of the snapshot package", "status": "Preview", "added": "2026-12-10" },
-    { "id": "snapshot-intro", "title": "Intro video", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/intro/", "category": "sites", "note": "Built to Move Up narrated intro", "status": "Live", "added": "2026-12-10" },
-    { "id": "snapshot-map", "title": "Top 100 target markets map", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/map/", "category": "sites", "note": "Interactive map of target markets", "status": "Live", "added": "2026-12-10" },
-    { "id": "snapshot-ab-results", "title": "Intro A/B results", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/ab-results/", "category": "sites", "note": "Cartoon vs realistic narration counts", "status": "Live", "added": "2026-12-10" },
-    { "id": "trailer-arena", "title": "Modular Trailer Arena", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-trailer-arena/", "category": "sites", "note": "Trailer arena concept, plan and truck-count builder", "status": "Live", "added": "2026-12-10" },
-    { "id": "college-gym", "title": "College Gym bolt-on seating", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-trailer-arena/college-gym.html", "category": "sites", "note": "College gym seating concept", "status": "Live", "added": "2026-12-10" },
-
-    { "id": "scoreboards", "title": "Scoreboard production package", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/", "category": "scoreboards", "note": "Home of the scoreboard package", "status": "Live", "added": "2026-12-10" },
-    { "id": "sb-boards", "title": "Boards", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/boards/", "category": "scoreboards", "note": "All scoreboard designs", "status": "Live", "added": "2026-12-10" },
-    { "id": "sb-board", "title": "Board display", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/board/", "category": "scoreboards", "note": "Single board display view", "status": "Live", "added": "2026-12-10" },
-    { "id": "sb-lower-thirds", "title": "Lower thirds", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/lower-thirds/", "category": "scoreboards", "note": "Player, stat, sponsor and up-next lower thirds", "status": "Live", "added": "2026-12-10" },
-    { "id": "sb-banners", "title": "Banners", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/banners/", "category": "scoreboards", "note": "Broadcast banners", "status": "Live", "added": "2026-12-10" },
-    { "id": "sb-intros", "title": "Intros, outros and openers", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/intros/", "category": "scoreboards", "note": "Show openers and closers", "status": "Live", "added": "2026-12-10" },
-    { "id": "sb-mock", "title": "Game-day layout mock", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/mock/", "category": "scoreboards", "note": "Full game-day screen layout", "status": "Live", "added": "2026-12-10" },
-    { "id": "sb-ticker", "title": "Ticker", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/ticker/", "category": "scoreboards", "note": "Score and news ticker", "status": "Live", "added": "2026-12-10" },
-    { "id": "sb-transitions", "title": "Score transitions", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/transitions/", "category": "scoreboards", "note": "Animated score change transitions", "status": "Live", "added": "2026-12-10" },
-
-    { "id": "gg-tv", "title": "Golden Guild TV", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-tv/", "category": "apps", "note": "Streaming app with live scoreboard overlays", "status": "Coming soon", "added": "2026-12-10" },
-    { "id": "gg-tv-run", "title": "Streaming app build run", "url": "https://cursor.com/agents/bc-d57e0a1c-eadb-591d-ac60-eac02f589970", "category": "apps", "note": "Cloud agent run for the streaming app (sign-in needed)", "status": "", "added": "2026-12-10" },
-
-    { "id": "review-open-seats", "title": "Review panel: open seats", "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/#review-panel-open-seats", "category": "approvals", "note": "Staffing gaps approval: Approve, Deny or Reserve each seat", "status": "Awaiting owner approval", "added": "2026-12-10" },
-    { "id": "ticket-dashboard", "title": "Owner ticket dashboard", "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/8d004dc8-8043-4910-b067-3ac1570c4e86", "category": "approvals", "note": "Items waiting on the owner (sign-in needed)", "status": "", "added": "2026-12-10" },
-
-    { "id": "master-board-previews", "title": "Master board previews", "url": "previews/gallery.html?set=master", "category": "previews", "note": "Basketball left, hockey right, herringbone center", "status": "Awaiting owner approval", "added": "2026-12-10" },
-    { "id": "lower-third-icons", "title": "Lower-third icon options", "url": "previews/gallery.html?set=icons", "category": "previews", "note": "Icon options and recommendation card", "status": "Preview", "added": "2026-12-10" },
-
-    { "id": "olympic-hockey-refs", "title": "Olympic hockey icon references", "url": "", "category": "references", "note": "Reference only; source pages will be linked here", "status": "Coming soon", "added": "2026-12-10" },
-
-    { "id": "holdings-catalogue", "title": "Holdings suite catalogue", "url": "", "category": "docs", "note": "Full catalogue of everything under Holdings", "status": "Coming soon", "added": "2026-12-10" },
-    { "id": "franchise-benefits-preview", "title": "Included Franchise Benefits preview", "url": "", "category": "docs", "note": "Expanded franchise benefits section preview", "status": "Coming soon", "added": "2026-12-10" },
-
-    { "id": "repo-snapshot", "title": "Snapshot repo", "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-snapshot", "category": "repos", "note": "Source for the snapshot site", "status": "", "added": "2026-12-10" },
-    { "id": "repo-scoreboards", "title": "Scoreboards repo", "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-scoreboards", "category": "repos", "note": "Source for the scoreboard package", "status": "", "added": "2026-12-10" },
-    { "id": "repo-trailer-arena", "title": "Trailer Arena repo", "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-trailer-arena", "category": "repos", "note": "Source for the trailer arena and college gym pages", "status": "", "added": "2026-12-10" },
-    { "id": "repo-tv", "title": "Golden Guild TV repo", "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-tv", "category": "repos", "note": "Source for the streaming app", "status": "Coming soon", "added": "2026-12-10" },
-    { "id": "repo-links", "title": "Link hub repo", "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-links", "category": "repos", "note": "Source and data file for this page", "status": "Live", "added": "2026-12-10" }
+    {
+      "id": "snapshot",
+      "title": "Snapshot site",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/",
+      "category": "sites",
+      "note": "Company structure, financial snapshot and timeline",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "snapshot-preview",
+      "title": "Built to Move Up preview",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/preview/",
+      "category": "sites",
+      "note": "Flagship preview of the snapshot package",
+      "status": "Preview",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "snapshot-intro",
+      "title": "Intro video",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/intro/",
+      "category": "sites",
+      "note": "Built to Move Up narrated intro",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "snapshot-map",
+      "title": "Top 100 target markets map",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/map/",
+      "category": "sites",
+      "note": "Interactive map of target markets",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "snapshot-ab-results",
+      "title": "Intro A/B results",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/ab-results/",
+      "category": "sites",
+      "note": "Cartoon vs realistic narration counts",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "trailer-arena",
+      "title": "Modular Trailer Arena",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-trailer-arena/",
+      "category": "sites",
+      "note": "Trailer arena concept, plan and truck-count builder",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "college-gym",
+      "title": "College Gym bolt-on seating",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-trailer-arena/college-gym.html",
+      "category": "sites",
+      "note": "College gym seating concept",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "scoreboards",
+      "title": "Scoreboard production package",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/",
+      "category": "scoreboards",
+      "note": "Home of the scoreboard package",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-boards",
+      "title": "Boards",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/boards/",
+      "category": "scoreboards",
+      "note": "All scoreboard designs",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-board",
+      "title": "Board display",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/board/",
+      "category": "scoreboards",
+      "note": "Single board display view",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-lower-thirds",
+      "title": "Lower thirds",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/lower-thirds/",
+      "category": "scoreboards",
+      "note": "Player, stat, sponsor and up-next lower thirds",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-banners",
+      "title": "Banners",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/banners/",
+      "category": "scoreboards",
+      "note": "Broadcast banners",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-intros",
+      "title": "Intros, outros and openers",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/intros/",
+      "category": "scoreboards",
+      "note": "Show openers and closers",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-mock",
+      "title": "Game-day layout mock",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/mock/",
+      "category": "scoreboards",
+      "note": "Full game-day screen layout",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-ticker",
+      "title": "Ticker",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/ticker/",
+      "category": "scoreboards",
+      "note": "Score and news ticker",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-transitions",
+      "title": "Score transitions",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/transitions/",
+      "category": "scoreboards",
+      "note": "Animated score change transitions",
+      "status": "Live",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "gg-tv",
+      "title": "Golden Guild TV",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-tv/",
+      "category": "apps",
+      "note": "Streaming app with live scoreboard overlays",
+      "status": "Coming soon",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "gg-tv-run",
+      "title": "Streaming app build run",
+      "url": "https://cursor.com/agents/bc-d57e0a1c-eadb-591d-ac60-eac02f589970",
+      "category": "apps",
+      "note": "Cloud agent run for the streaming app (sign-in needed)",
+      "status": "",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "review-open-seats",
+      "title": "Review panel: open seats",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/#review-panel-open-seats",
+      "category": "approvals",
+      "note": "Staffing gaps approval: Approve, Deny or Reserve each seat",
+      "status": "Awaiting owner approval",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "ticket-dashboard",
+      "title": "Owner ticket dashboard",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/8d004dc8-8043-4910-b067-3ac1570c4e86",
+      "category": "approvals",
+      "note": "Items waiting on the owner (sign-in needed)",
+      "status": "",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "master-board-previews",
+      "title": "Master board previews",
+      "url": "previews/gallery.html?set=master",
+      "category": "previews",
+      "note": "Basketball left, hockey right, herringbone center",
+      "status": "Awaiting owner approval",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "lower-third-icons",
+      "title": "Lower-third icon options",
+      "url": "previews/gallery.html?set=icons",
+      "category": "previews",
+      "note": "Icon options and recommendation card",
+      "status": "Preview",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "olympic-hockey-refs",
+      "title": "Olympic hockey icon references",
+      "url": "",
+      "category": "references",
+      "note": "Reference only; source pages will be linked here",
+      "status": "Coming soon",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-snapshot",
+      "title": "Snapshot repo",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-snapshot",
+      "category": "repos",
+      "note": "Source for the snapshot site",
+      "status": "",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-scoreboards",
+      "title": "Scoreboards repo",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-scoreboards",
+      "category": "repos",
+      "note": "Source for the scoreboard package",
+      "status": "",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-trailer-arena",
+      "title": "Trailer Arena repo",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-trailer-arena",
+      "category": "repos",
+      "note": "Source for the trailer arena and college gym pages",
+      "status": "",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-tv",
+      "title": "Golden Guild TV repo",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-tv",
+      "category": "repos",
+      "note": "Source for the streaming app",
+      "status": "Coming soon",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-links",
+      "title": "Link hub repo",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-links",
+      "category": "repos",
+      "note": "Source and data file for this page",
+      "status": "Live",
+      "added": "2026-12-10"
+    }
   ]
 }

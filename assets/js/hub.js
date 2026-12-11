@@ -33,7 +33,8 @@
     s = (s || "").toLowerCase();
     if (s === "live") return "s-live";
     if (s === "preview") return "s-preview";
-    if (s.indexOf("awaiting") === 0) return "s-await";
+    if (s.indexOf("awaiting") >= 0) return "s-await";
+    if (s.indexOf("internal") >= 0) return "s-dd";
     if (s.indexOf("due diligence") >= 0) return "s-dd";
     return "s-soon";
   }
