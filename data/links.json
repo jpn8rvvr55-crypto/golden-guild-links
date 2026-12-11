@@ -6,49 +6,49 @@
     {
       "id": "sites",
       "title": "Sites",
-      "icon": "\ud83c\udfdf\ufe0f",
+      "icon": "🏟️",
       "order": 1
     },
     {
       "id": "scoreboards",
       "title": "Scoreboards",
-      "icon": "\ud83d\udcfa",
+      "icon": "📺",
       "order": 2
     },
     {
       "id": "apps",
       "title": "Apps",
-      "icon": "\ud83d\udcf1",
+      "icon": "📱",
       "order": 3
     },
     {
       "id": "approvals",
       "title": "Approvals",
-      "icon": "\u2705",
+      "icon": "✅",
       "order": 4
     },
     {
       "id": "previews",
       "title": "Previews",
-      "icon": "\ud83d\uddbc\ufe0f",
+      "icon": "🖼️",
       "order": 5
     },
     {
       "id": "references",
       "title": "References",
-      "icon": "\ud83d\udd0e",
+      "icon": "🔎",
       "order": 6
     },
     {
       "id": "docs",
       "title": "Docs",
-      "icon": "\ud83d\udcc4",
+      "icon": "📄",
       "order": 7
     },
     {
       "id": "repos",
       "title": "Repos",
-      "icon": "\ud83d\uddc2\ufe0f",
+      "icon": "🗂️",
       "order": 8
     }
   ],
@@ -366,6 +366,15 @@
       "category": "sites",
       "note": "Custom domain for the snapshot site, served by GitHub Pages",
       "status": "Live",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "crm-timeline-recalc",
+      "title": "CRM timeline recalculation",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/f36b7803-d224-40f5-8df4-66b190ab9d03",
+      "category": "approvals",
+      "note": "Beta and finish dates before and after today's directives, days saved, bottleneck chain and change options; requires owner sign-in",
+      "status": "Private (sign-in)",
       "added": "2026-12-11"
     }
   ]
