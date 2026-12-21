@@ -1,4 +1,6 @@
-# Golden Guild Link Hub
+# Golden Guild Link Hub · BACKUP
+
+This page is the **backup mirror** of the Executive Office Suite's Ecosystem Command Link Hub (https://executive.goldenguildusa.com/), which is the PRIMARY hub. Categories and link order match the Executive Suite 1:1, grouped by the Golden Guild Holdings subsidiary hierarchy.
 
 Live: https://jpn8rvvr55-crypto.github.io/golden-guild-links/
 
@@ -22,7 +24,7 @@ Add one object to the `links` array in `data/links.json`:
 | `url` | yes | Full `https://` URL, or a path inside this site (e.g. `previews/gallery.html?set=master`). Use `""` for a "Coming soon" placeholder, which shows as a non-tappable tile. |
 | `category` | yes | A category `id` from the `categories` array |
 | `note` | no | One-line description under the label |
-| `status` | no | Chip: `Live`, `Preview`, `Awaiting owner approval`, `Per due diligence`, `Coming soon`, or `""` for none |
+| `status` | no | Badge: `LIVE`, `SSO`, `PUBLIC`, `DOC`, or `""` for none |
 | `icon` | no | Emoji override; defaults to the category icon |
 | `added` | yes | Date added, `YYYY-MM-DD` |
 

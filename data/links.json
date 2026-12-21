@@ -1,489 +1,616 @@
 {
-  "title": "Golden Guild Link Hub",
-  "tagline": "Every Golden Guild link, in one place",
+  "title": "Golden Guild Link Hub · Backup",
+  "tagline": "Backup mirror of the Executive Office Suite navigation",
+  "primary": "https://executive.goldenguildusa.com/",
   "updated": "2026-12-20",
   "categories": [
     {
-      "id": "sites",
-      "title": "Sites",
-      "icon": "🏟️",
+      "id": "holdings",
+      "title": "Golden Guild Holdings LLC · Core & Executive Command",
+      "short": "Holdings",
       "order": 1
     },
     {
-      "id": "scoreboards",
-      "title": "Scoreboards",
-      "icon": "📺",
+      "id": "exteriors",
+      "title": "Golden Guild Exterior Solutions Group LLC · Established",
+      "short": "Exterior Solutions",
       "order": 2
     },
     {
-      "id": "apps",
-      "title": "Apps",
-      "icon": "📱",
+      "id": "franchise",
+      "title": "Golden Guild Franchise Group LLC · Leagues & Arenas · Establishing",
+      "short": "Franchise & Leagues",
       "order": 3
     },
     {
-      "id": "approvals",
-      "title": "Approvals",
-      "icon": "✅",
+      "id": "tech",
+      "title": "Golden Guild Technologies Group LLC · Establishing",
+      "short": "Technologies",
       "order": 4
     },
     {
-      "id": "previews",
-      "title": "Previews",
-      "icon": "🖼️",
+      "id": "media",
+      "title": "Golden Guild Entertainment & Media · Ecosystem Reference",
+      "short": "Media & Reference",
       "order": 5
-    },
-    {
-      "id": "references",
-      "title": "References",
-      "icon": "🔎",
-      "order": 6
-    },
-    {
-      "id": "docs",
-      "title": "Docs",
-      "icon": "📄",
-      "order": 7
-    },
-    {
-      "id": "repos",
-      "title": "Repos",
-      "icon": "🗂️",
-      "order": 8
     }
   ],
   "links": [
     {
-      "id": "snapshot",
-      "title": "Snapshot site",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/",
-      "category": "sites",
-      "note": "Company structure, financial snapshot and timeline",
-      "status": "Live",
-      "added": "2026-12-10"
+      "id": "executive-office-suite",
+      "title": "Executive Office Suite",
+      "url": "https://executive.goldenguildusa.com/",
+      "category": "holdings",
+      "note": "PRIMARY Ecosystem Command Hub · Owner & Holdings Executive sign-in",
+      "status": "SSO",
+      "added": "2026-12-20"
     },
     {
-      "id": "snapshot-preview",
-      "title": "Built to Move Up preview",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/preview/",
-      "category": "sites",
-      "note": "Flagship preview of the snapshot package",
-      "status": "Preview",
-      "added": "2026-12-10"
+      "id": "holdings-galaxy-view",
+      "title": "Holdings Galaxy View",
+      "url": "https://executive.goldenguildusa.com/#/",
+      "category": "holdings",
+      "note": "Tiered subsidiary explosion on the Executive Suite Layer 1 overview",
+      "status": "SSO",
+      "added": "2026-12-20"
     },
     {
-      "id": "snapshot-intro",
-      "title": "Intro video",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/intro/",
-      "category": "sites",
-      "note": "Built to Move Up narrated intro",
-      "status": "Live",
-      "added": "2026-12-10"
+      "id": "sso-hub",
+      "title": "Golden Guild SSO Hub",
+      "url": "https://id.goldenguildusa.com/",
+      "category": "holdings",
+      "note": "Central passkey, Face ID and 2FA sign-in for every Golden Guild portal",
+      "status": "SSO",
+      "added": "2026-12-20"
     },
     {
-      "id": "snapshot-map",
-      "title": "Top 100 target markets map",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/map/",
-      "category": "sites",
-      "note": "Interactive map of target markets",
-      "status": "Live",
-      "added": "2026-12-10"
+      "id": "account-security",
+      "title": "Account Security & 2FA",
+      "url": "https://id.goldenguildusa.com/account/security",
+      "category": "holdings",
+      "note": "Passkeys, authenticator app and sign-in methods",
+      "status": "SSO",
+      "added": "2026-12-20"
     },
     {
-      "id": "snapshot-ab-results",
-      "title": "Intro A/B results",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/ab-results/",
-      "category": "sites",
-      "note": "Cartoon vs realistic narration counts",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "trailer-arena",
-      "title": "Modular Trailer Arena",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-trailer-arena/",
-      "category": "sites",
-      "note": "Trailer arena concept, plan and truck-count builder",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "college-gym",
-      "title": "College Gym bolt-on seating",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-trailer-arena/college-gym.html",
-      "category": "sites",
-      "note": "College gym seating concept",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "included-franchise-benefits",
-      "title": "Included Franchise Benefits",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-snapshot/#included-franchise-benefits",
-      "category": "sites",
-      "note": "Everything a franchise receives: 78 tiles in 7 groups, under the Organization tree",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "scoreboards",
-      "title": "Scoreboard production package",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/",
-      "category": "scoreboards",
-      "note": "Home of the scoreboard package",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "sb-boards",
-      "title": "Boards",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/boards/",
-      "category": "scoreboards",
-      "note": "All scoreboard designs",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "sb-board",
-      "title": "Board display",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/board/",
-      "category": "scoreboards",
-      "note": "Single board display view",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "sb-lower-thirds",
-      "title": "Lower thirds",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/lower-thirds/",
-      "category": "scoreboards",
-      "note": "Player, stat, sponsor and up-next lower thirds",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "sb-banners",
-      "title": "Banners",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/banners/",
-      "category": "scoreboards",
-      "note": "Broadcast banners",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "sb-intros",
-      "title": "Intros, outros and openers",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/intros/",
-      "category": "scoreboards",
-      "note": "Show openers and closers",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "sb-mock",
-      "title": "Game-day layout mock",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/mock/",
-      "category": "scoreboards",
-      "note": "Full game-day screen layout",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "sb-ticker",
-      "title": "Ticker",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/ticker/",
-      "category": "scoreboards",
-      "note": "Score and news ticker",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "sb-transitions",
-      "title": "Score transitions",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/transitions/",
-      "category": "scoreboards",
-      "note": "Animated score change transitions",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "gg-tv",
-      "title": "Golden Guild TV",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-tv/",
-      "category": "apps",
-      "note": "Streaming app with live scoreboard overlays",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "gg-tv-run",
-      "title": "Streaming app build run",
-      "url": "https://cursor.com/agents/bc-d57e0a1c-eadb-591d-ac60-eac02f589970",
-      "category": "apps",
-      "note": "Cloud agent run for the streaming app (sign-in needed)",
-      "status": "",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "review-open-seats",
-      "title": "Approvals: pending tickets",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/8d004dc8-8043-4910-b067-3ac1570c4e86",
-      "category": "approvals",
-      "note": "Pending-approval tickets on the owner ticket dashboard: seats (incl. Commercial lending seat), design picks and more",
-      "status": "Private (sign-in)",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "master-board-previews",
-      "title": "Master board previews",
-      "url": "previews/gallery.html?set=master",
-      "category": "previews",
-      "note": "Basketball left, hockey right, herringbone center",
-      "status": "Awaiting owner approval",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "lower-third-icons",
-      "title": "Lower-third icon options",
-      "url": "previews/gallery.html?set=icons",
-      "category": "previews",
-      "note": "Icon options and recommendation card",
-      "status": "Preview",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "olympic-hockey-refs",
-      "title": "Olympic hockey icon references",
-      "url": "",
-      "category": "references",
-      "note": "Reference only; source pages will be linked here",
-      "status": "Coming soon",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "repo-snapshot",
-      "title": "Snapshot repo",
-      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-snapshot",
-      "category": "repos",
-      "note": "Source for the snapshot site",
-      "status": "",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "repo-scoreboards",
-      "title": "Scoreboards repo",
-      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-scoreboards",
-      "category": "repos",
-      "note": "Source for the scoreboard package",
-      "status": "",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "repo-trailer-arena",
-      "title": "Trailer Arena repo",
-      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-trailer-arena",
-      "category": "repos",
-      "note": "Source for the trailer arena and college gym pages",
-      "status": "",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "repo-tv",
-      "title": "Golden Guild TV repo",
-      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-tv",
-      "category": "repos",
-      "note": "Source for the streaming app",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "repo-links",
-      "title": "Link hub repo",
-      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-links",
-      "category": "repos",
-      "note": "Source and data file for this page",
-      "status": "Live",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "tagline-matchup",
-      "title": "Tagline matchup (internal)",
-      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/internal/tagline-matchup.html",
-      "category": "scoreboards",
-      "note": "Six step-two tagline candidates ranked head-to-head on the scoreboard; unlisted, not linked from the public nav",
-      "status": "Internal",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "approvals-by-department",
-      "title": "Approvals by department (private)",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/caab4f4f-0092-43f5-9ec2-d4892bc2ef63",
-      "category": "approvals",
-      "note": "One tab per department with its pending approval tickets; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "repo-guild-master-crm",
-      "title": "Guild Master CRM repo (private)",
-      "url": "https://github.com/jpn8rvvr55-crypto/guild-master-crm",
-      "category": "repos",
-      "note": "Main repo for the Guild Master CRM build (private; sign-in needed)",
-      "status": "Private",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "j-vs-iris-scoreboard",
-      "title": "J vs Iris scoreboard (private)",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/1aed5d92-a92a-4932-bf1c-faa4a2d892b7",
-      "category": "approvals",
-      "note": "Live J vs Iris catch score with scrolling ticker; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "franchisee-projections-timeline",
-      "title": "Franchisee projections timeline (private)",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/5c03e2ec-1769-409f-871a-3950a780fd9e",
-      "category": "approvals",
-      "note": "Internal planning model: single vs dual-sport net cash timeline from the base model; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-11"
-    },
-    {
-      "id": "tech-stack-cloud-comparison",
-      "title": "Tech stack: AWS vs Google Cloud vs Azure",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/851884d0-5b25-41b4-be04-839cf126c4e2",
-      "category": "approvals",
-      "note": "Full-stack cloud mapping with early and growth monthly cost estimates (infrastructure only)",
-      "status": "Private (sign-in)",
-      "added": "2026-12-11"
+      "id": "link-hub-backup",
+      "title": "Golden Guild Link Hub (Backup)",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-links/",
+      "category": "holdings",
+      "note": "BACKUP mirror of this Executive Suite navigation, same categories and order",
+      "status": "LIVE",
+      "added": "2026-12-20"
     },
     {
       "id": "snapshot-goldenguildusa",
       "title": "Snapshot site (goldenguildusa.com)",
       "url": "https://goldenguildusa.com/",
-      "category": "sites",
-      "note": "Custom domain for the snapshot site, served by GitHub Pages",
-      "status": "Live",
-      "added": "2026-12-11"
+      "category": "holdings",
+      "note": "Company structure, financial snapshot and timeline",
+      "status": "LIVE",
+      "added": "2026-12-10"
     },
     {
-      "id": "crm-timeline-recalc",
-      "title": "CRM timeline recalculation",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/f36b7803-d224-40f5-8df4-66b190ab9d03",
-      "category": "approvals",
-      "note": "Beta and finish dates before and after today's directives, days saved, bottleneck chain and change options; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-11"
+      "id": "approvals-pending",
+      "title": "Approvals: pending tickets",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/8d004dc8-8043-4910-b067-3ac1570c4e86",
+      "category": "holdings",
+      "note": "Pending-approval tickets on the owner ticket dashboard; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "approvals-by-department",
+      "title": "Approvals by department",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/caab4f4f-0092-43f5-9ec2-d4892bc2ef63",
+      "category": "holdings",
+      "note": "One tab per department with its pending approval tickets; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "wellness-schedule",
+      "title": "Executive Wellness & Schedule",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/aeb0504a-0143-4190-b38b-b4ba60ae5564",
+      "category": "holdings",
+      "note": "Executive wellness and schedule board; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "company-hub",
+      "title": "Exterior Solutions Company Hub",
+      "url": "https://goldenguildexteriorsolutions.com/hub",
+      "category": "exteriors",
+      "note": "Company operations hub behind SSO sign-in",
+      "status": "SSO",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "ext-proposals",
+      "title": "Proposals & Invoicing",
+      "url": "https://goldenguildexteriorsolutions.com/proposals",
+      "category": "exteriors",
+      "note": "Beta ops · proposals, tiers and invoicing",
+      "status": "SSO",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "ext-dispatch",
+      "title": "Field Dispatch",
+      "url": "https://goldenguildexteriorsolutions.com/dispatch",
+      "category": "exteriors",
+      "note": "Beta ops · field dispatch board",
+      "status": "SSO",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "ext-production",
+      "title": "Production · Crews & Materials",
+      "url": "https://goldenguildexteriorsolutions.com/production",
+      "category": "exteriors",
+      "note": "Beta ops · crews, compliance and materials",
+      "status": "SSO",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "ext-training",
+      "title": "Training LMS",
+      "url": "https://goldenguildexteriorsolutions.com/training",
+      "category": "exteriors",
+      "note": "Beta ops · training portal",
+      "status": "SSO",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "ext-client-portal",
+      "title": "Client Project Portal",
+      "url": "https://goldenguildexteriorsolutions.com/client-portal",
+      "category": "exteriors",
+      "note": "Beta ops · client project view",
+      "status": "SSO",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "ext-onboarding",
+      "title": "AI Self-Onboarding Hub",
+      "url": "https://goldenguildexteriorsolutions.com/onboarding",
+      "category": "exteriors",
+      "note": "Beta ops · crew, vendor and client self-onboarding packets",
+      "status": "SSO",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "ext-financial-hud",
+      "title": "Financial Health HUD",
+      "url": "https://goldenguildexteriorsolutions.com/hub#financialHudPanel",
+      "category": "exteriors",
+      "note": "Live role-scoped running totals on the Company Hub",
+      "status": "SSO",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "public-coming-soon",
+      "title": "Public Coming Soon site",
+      "url": "https://goldenguildexteriors.com/",
+      "category": "exteriors",
+      "note": "Public customer site for Golden Guild Exterior Solutions",
+      "status": "PUBLIC",
+      "added": "2026-12-20"
     },
     {
       "id": "mascot-crew-character-bible",
       "title": "Mascot Crew Character Bible",
       "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/f14d9e70-839f-463f-95f3-4a3cc62f363c",
-      "category": "docs",
+      "category": "exteriors",
       "note": "Golden Guild Exteriors mascot crew character bible; requires owner sign-in",
-      "status": "Private (sign-in)",
+      "status": "DOC",
       "added": "2026-12-20"
     },
     {
       "id": "direct-mail-omnichannel",
       "title": "Direct Mail + Omnichannel Engine",
       "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/c5b270a5-aa7a-41e3-9274-ba15859522ae",
-      "category": "docs",
+      "category": "exteriors",
       "note": "Golden Guild Exteriors direct mail and omnichannel engine; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-20"
-    },
-    {
-      "id": "league-data-audit",
-      "title": "League data audit",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/a3738927-57b3-41be-a3ca-cae5abe907c0",
-      "category": "docs",
-      "note": "Owner decisions compared with the league docs; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-20"
-    },
-    {
-      "id": "gg-system-vs-leagues",
-      "title": "Golden Guild system vs leagues and arenas",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/9fb814d8-c7ae-4f98-ab7d-0253cf14f8ae",
-      "category": "docs",
-      "note": "Comparison with leagues and arenas that tried; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-20"
-    },
-    {
-      "id": "merchant-prospect-list",
-      "title": "Merchant prospect list: Texas and Florida",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/38eb6bbd-2237-4a38-acc5-3d4ed23a2424",
-      "category": "docs",
-      "note": "Merchant prospects in Texas and Florida; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-20"
-    },
-    {
-      "id": "virtual-office-brand",
-      "title": "Virtual Office to Live-Work-Play Brand",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/b74ce4ed-88ff-4844-ac3a-e103604e025b",
-      "category": "docs",
-      "note": "Virtual office to live-work-play brand review; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-20"
-    },
-    {
-      "id": "four-square-service-package",
-      "title": "4-Square Service Package (Concept)",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/153ed322-14be-449f-9353-9ca4c446ce2b",
-      "category": "docs",
-      "note": "Cart and AI intake concept; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-20"
-    },
-    {
-      "id": "weekly-board-review-dec-15",
-      "title": "Weekly board review — Dec 15, 2026",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/1763bc7a-f99b-4316-8abf-dd72b9060e31",
-      "category": "docs",
-      "note": "Golden Guild weekly board review for Dec 15, 2026; requires owner sign-in",
-      "status": "Private (sign-in)",
-      "added": "2026-12-20"
-    },
-    {
-      "id": "health-tracker-sourcing",
-      "title": "Health Tracker Sourcing Report",
-      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/ae5a99e9-3ede-4f3b-a524-45d7353ceabd",
-      "category": "docs",
-      "note": "Tiered lineup sourcing report; requires owner sign-in",
-      "status": "Private (sign-in)",
+      "status": "DOC",
       "added": "2026-12-20"
     },
     {
       "id": "roofing-gc-licensing",
       "title": "Roofing & GC licensing matrix",
       "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/9c9ba9f3-0274-497a-8c86-df053e38ef42",
-      "category": "docs",
+      "category": "exteriors",
       "note": "Roofing and GC licensing matrix and tracker; requires owner sign-in",
-      "status": "Private (sign-in)",
+      "status": "DOC",
       "added": "2026-12-20"
     },
     {
-      "id": "executive-office-suite",
-      "title": "Executive Office Suite",
-      "url": "https://executive.goldenguildusa.com/",
-      "category": "sites",
-      "note": "Owner executive suite behind the security HUD sign-in",
-      "status": "Private (sign-in)",
+      "id": "snapshot-preview",
+      "title": "Built to Move Up preview",
+      "url": "https://goldenguildusa.com/preview/",
+      "category": "franchise",
+      "note": "Flagship preview of the snapshot package",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "snapshot-intro",
+      "title": "Intro video",
+      "url": "https://goldenguildusa.com/intro/",
+      "category": "franchise",
+      "note": "Built to Move Up narrated intro",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "snapshot-map",
+      "title": "Top 100 target markets map",
+      "url": "https://goldenguildusa.com/map/",
+      "category": "franchise",
+      "note": "Interactive map of target markets",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "snapshot-ab-results",
+      "title": "Intro A/B results",
+      "url": "https://goldenguildusa.com/ab-results/",
+      "category": "franchise",
+      "note": "Cartoon vs realistic narration counts",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "included-franchise-benefits",
+      "title": "Included Franchise Benefits",
+      "url": "https://goldenguildusa.com/#included-franchise-benefits",
+      "category": "franchise",
+      "note": "Everything a market partner receives, under the Organization tree",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "trailer-arena",
+      "title": "Modular Trailer Arena",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-trailer-arena/",
+      "category": "franchise",
+      "note": "Trailer arena concept, plan and truck-count builder",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "college-gym",
+      "title": "College Gym bolt-on seating",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-trailer-arena/college-gym.html",
+      "category": "franchise",
+      "note": "College gym seating concept",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "league-data-audit",
+      "title": "League data audit",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/a3738927-57b3-41be-a3ca-cae5abe907c0",
+      "category": "franchise",
+      "note": "Owner decisions compared with the league docs; requires owner sign-in",
+      "status": "DOC",
       "added": "2026-12-20"
     },
     {
-      "id": "exterior-solutions-portal",
-      "title": "Exterior Solutions portal",
-      "url": "https://goldenguildexteriorsolutions.com/",
-      "category": "sites",
-      "note": "Company operations hub behind sign-in",
-      "status": "Private (sign-in)",
+      "id": "gg-system-vs-leagues",
+      "title": "Golden Guild system vs leagues and arenas",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/9fb814d8-c7ae-4f98-ab7d-0253cf14f8ae",
+      "category": "franchise",
+      "note": "Comparison with leagues and arenas that tried; requires owner sign-in",
+      "status": "DOC",
       "added": "2026-12-20"
+    },
+    {
+      "id": "franchisee-projections-timeline",
+      "title": "Franchisee projections timeline",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/5c03e2ec-1769-409f-871a-3950a780fd9e",
+      "category": "franchise",
+      "note": "Internal planning model: single vs dual-sport net cash timeline; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "master-board-previews",
+      "title": "Master board previews",
+      "url": "previews/gallery.html?set=master",
+      "category": "franchise",
+      "note": "Basketball left, hockey right, herringbone center",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-guild-master-crm",
+      "title": "Guild Master CRM repo (private)",
+      "url": "https://github.com/jpn8rvvr55-crypto/guild-master-crm",
+      "category": "tech",
+      "note": "Main repo for the Guild Master CRM build (private; sign-in needed)",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "crm-timeline-recalc",
+      "title": "CRM timeline recalculation",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/f36b7803-d224-40f5-8df4-66b190ab9d03",
+      "category": "tech",
+      "note": "Beta and finish dates before and after directives, days saved and bottleneck chain; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "tech-stack-cloud-comparison",
+      "title": "Tech stack: AWS vs Google Cloud vs Azure",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/851884d0-5b25-41b4-be04-839cf126c4e2",
+      "category": "tech",
+      "note": "Full-stack cloud mapping with early and growth monthly cost estimates (infrastructure only)",
+      "status": "DOC",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "health-tracker-sourcing",
+      "title": "Health Tracker Sourcing Report",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/ae5a99e9-3ede-4f3b-a524-45d7353ceabd",
+      "category": "tech",
+      "note": "Smart tracking · tiered lineup sourcing report; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "four-square-service-package",
+      "title": "4-Square Service Package (Concept)",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/153ed322-14be-449f-9353-9ca4c446ce2b",
+      "category": "tech",
+      "note": "Cart and AI intake concept; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "merchant-prospect-list",
+      "title": "Merchant prospect list: Texas and Florida",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/38eb6bbd-2237-4a38-acc5-3d4ed23a2424",
+      "category": "tech",
+      "note": "Merchant prospects in Texas and Florida; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "scoreboards",
+      "title": "Scoreboard production package",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/",
+      "category": "media",
+      "note": "Home of the scoreboard package",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-boards",
+      "title": "Boards",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/boards/",
+      "category": "media",
+      "note": "All scoreboard designs",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-board",
+      "title": "Board display",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/board/",
+      "category": "media",
+      "note": "Single board display view",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-lower-thirds",
+      "title": "Lower thirds",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/lower-thirds/",
+      "category": "media",
+      "note": "Player, stat, sponsor and up-next lower thirds",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-banners",
+      "title": "Banners",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/banners/",
+      "category": "media",
+      "note": "Broadcast banners",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-intros",
+      "title": "Intros, outros and openers",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/intros/",
+      "category": "media",
+      "note": "Show openers and closers",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-mock",
+      "title": "Game-day layout mock",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/mock/",
+      "category": "media",
+      "note": "Full game-day screen layout",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-ticker",
+      "title": "Ticker",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/ticker/",
+      "category": "media",
+      "note": "Score and news ticker",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sb-transitions",
+      "title": "Score transitions",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/transitions/",
+      "category": "media",
+      "note": "Animated score change transitions",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "tagline-matchup",
+      "title": "Tagline matchup (internal)",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-scoreboards/internal/tagline-matchup.html",
+      "category": "media",
+      "note": "Six step-two tagline candidates ranked head-to-head; unlisted",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "gg-tv",
+      "title": "Golden Guild TV",
+      "url": "https://jpn8rvvr55-crypto.github.io/golden-guild-tv/",
+      "category": "media",
+      "note": "Streaming app with live scoreboard overlays",
+      "status": "LIVE",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "gg-tv-run",
+      "title": "Streaming app build run",
+      "url": "https://cursor.com/agents/bc-d57e0a1c-eadb-591d-ac60-eac02f589970",
+      "category": "media",
+      "note": "Cloud agent run for the streaming app (sign-in needed)",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "lower-third-icons",
+      "title": "Lower-third icon options",
+      "url": "previews/gallery.html?set=icons",
+      "category": "media",
+      "note": "Icon options and recommendation card",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "weekly-board-review-dec-15",
+      "title": "Weekly board review — Dec 15, 2026",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/1763bc7a-f99b-4316-8abf-dd72b9060e31",
+      "category": "media",
+      "note": "Golden Guild weekly board review for Dec 15, 2026; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "virtual-office-brand",
+      "title": "Virtual Office to Live-Work-Play Brand",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/b74ce4ed-88ff-4844-ac3a-e103604e025b",
+      "category": "media",
+      "note": "Virtual office to live-work-play brand review; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "j-vs-iris-scoreboard",
+      "title": "J vs Iris scoreboard",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/1aed5d92-a92a-4932-bf1c-faa4a2d892b7",
+      "category": "media",
+      "note": "Live J vs Iris catch score with scrolling ticker; requires owner sign-in",
+      "status": "DOC",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "legal-privacy",
+      "title": "Privacy Policy",
+      "url": "https://goldenguildexteriors.com/privacy",
+      "category": "media",
+      "note": "Public legal page",
+      "status": "PUBLIC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "legal-terms",
+      "title": "Terms of Service",
+      "url": "https://goldenguildexteriors.com/terms",
+      "category": "media",
+      "note": "Public legal page",
+      "status": "PUBLIC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "legal-refund",
+      "title": "Refund & Cancellation Policy",
+      "url": "https://goldenguildexteriors.com/refund",
+      "category": "media",
+      "note": "Public legal page",
+      "status": "PUBLIC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "legal-proofs",
+      "title": "Direct Mail Campaign Review (Proofs)",
+      "url": "https://goldenguildexteriors.com/proofs",
+      "category": "media",
+      "note": "Public proofs review page",
+      "status": "PUBLIC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "legal-contact",
+      "title": "Contact",
+      "url": "https://goldenguildexteriors.com/contact",
+      "category": "media",
+      "note": "Public contact page",
+      "status": "PUBLIC",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "repo-snapshot",
+      "title": "Snapshot repo",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-snapshot",
+      "category": "media",
+      "note": "Source for the snapshot site",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-scoreboards",
+      "title": "Scoreboards repo",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-scoreboards",
+      "category": "media",
+      "note": "Source for the scoreboard package",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-trailer-arena",
+      "title": "Trailer Arena repo",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-trailer-arena",
+      "category": "media",
+      "note": "Source for the trailer arena and college gym pages",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-tv",
+      "title": "Golden Guild TV repo",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-tv",
+      "category": "media",
+      "note": "Source for the streaming app",
+      "status": "DOC",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "repo-links",
+      "title": "Link hub repo (Backup)",
+      "url": "https://github.com/jpn8rvvr55-crypto/golden-guild-links",
+      "category": "media",
+      "note": "Source and data file for the backup Link Hub",
+      "status": "DOC",
+      "added": "2026-12-10"
     }
   ]
 }
