@@ -2,7 +2,7 @@
 
 This page is the **backup mirror** of the Executive Office Suite's Ecosystem Command Link Hub (https://executive.goldenguildusa.com/), which is the PRIMARY hub. Categories and link order match the Executive Suite 1:1, grouped by the Golden Guild Holdings subsidiary hierarchy.
 
-Live: https://jpn8rvvr55-crypto.github.io/golden-guild-links/
+Live: https://links.goldenguildusa.com/
 
 A touch-first, tablet-first page with one button for every Golden Guild project link, grouped by category. It has a sticky category filter bar and a search box.
 
@@ -57,4 +57,4 @@ Golden Guild's own preview PNGs live in `previews/`. `previews/gallery.html?set=
 
 ## Publish
 
-Commit on `main`, then push `main` and fast-forward `gh-pages` to the same commit. `.nojekyll` keeps GitHub Pages from processing the files.
+Hosted on the owned domain https://links.goldenguildusa.com/ as the `gg-links-backup` Cloudflare Worker (static assets, workers.dev disabled, noindex). Commit on `main` and push `main` so git stays in sync as a code backup. GitHub Pages is turned off: Golden Guild names are never hosted on a free `github.io` subdomain.
