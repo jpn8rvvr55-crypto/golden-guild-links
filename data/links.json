@@ -1,7 +1,7 @@
 {
   "title": "Golden Guild Link Hub",
   "tagline": "Every Golden Guild link, in one place",
-  "updated": "2026-12-11",
+  "updated": "2026-12-20",
   "categories": [
     {
       "id": "sites",
@@ -376,6 +376,114 @@
       "note": "Beta and finish dates before and after today's directives, days saved, bottleneck chain and change options; requires owner sign-in",
       "status": "Private (sign-in)",
       "added": "2026-12-11"
+    },
+    {
+      "id": "mascot-crew-character-bible",
+      "title": "Mascot Crew Character Bible",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/f14d9e70-839f-463f-95f3-4a3cc62f363c",
+      "category": "docs",
+      "note": "Golden Guild Exteriors mascot crew character bible; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "direct-mail-omnichannel",
+      "title": "Direct Mail + Omnichannel Engine",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/c5b270a5-aa7a-41e3-9274-ba15859522ae",
+      "category": "docs",
+      "note": "Golden Guild Exteriors direct mail and omnichannel engine; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "league-data-audit",
+      "title": "League data audit",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/a3738927-57b3-41be-a3ca-cae5abe907c0",
+      "category": "docs",
+      "note": "Owner decisions compared with the league docs; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "gg-system-vs-leagues",
+      "title": "Golden Guild system vs leagues and arenas",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/9fb814d8-c7ae-4f98-ab7d-0253cf14f8ae",
+      "category": "docs",
+      "note": "Comparison with leagues and arenas that tried; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "merchant-prospect-list",
+      "title": "Merchant prospect list: Texas and Florida",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/38eb6bbd-2237-4a38-acc5-3d4ed23a2424",
+      "category": "docs",
+      "note": "Merchant prospects in Texas and Florida; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "virtual-office-brand",
+      "title": "Virtual Office to Live-Work-Play Brand",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/b74ce4ed-88ff-4844-ac3a-e103604e025b",
+      "category": "docs",
+      "note": "Virtual office to live-work-play brand review; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "four-square-service-package",
+      "title": "4-Square Service Package (Concept)",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/153ed322-14be-449f-9353-9ca4c446ce2b",
+      "category": "docs",
+      "note": "Cart and AI intake concept; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "weekly-board-review-dec-15",
+      "title": "Weekly board review — Dec 15, 2026",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/1763bc7a-f99b-4316-8abf-dd72b9060e31",
+      "category": "docs",
+      "note": "Golden Guild weekly board review for Dec 15, 2026; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "health-tracker-sourcing",
+      "title": "Health Tracker Sourcing Report",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/ae5a99e9-3ede-4f3b-a524-45d7353ceabd",
+      "category": "docs",
+      "note": "Tiered lineup sourcing report; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "roofing-gc-licensing",
+      "title": "Roofing & GC licensing matrix",
+      "url": "https://cursor.com/canvas/store-d21891d7-e9f9-4c3e-84a4-527a383a039f/9c9ba9f3-0274-497a-8c86-df053e38ef42",
+      "category": "docs",
+      "note": "Roofing and GC licensing matrix and tracker; requires owner sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "executive-office-suite",
+      "title": "Executive Office Suite",
+      "url": "https://executive.goldenguildusa.com/",
+      "category": "sites",
+      "note": "Owner executive suite behind the security HUD sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "exterior-solutions-portal",
+      "title": "Exterior Solutions portal",
+      "url": "https://goldenguildexteriorsolutions.com/",
+      "category": "sites",
+      "note": "Company operations hub behind sign-in",
+      "status": "Private (sign-in)",
+      "added": "2026-12-20"
     }
   ]
 }
